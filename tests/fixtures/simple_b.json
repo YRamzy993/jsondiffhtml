@@ -1,0 +1,9 @@
+{
+  "version": "1.1.0",
+  "tags": ["stable", "public"],
+  "users": [
+    { "id": 1, "name": "Alice", "role": "admin" },
+    { "id": 2, "name": "Bob", "role": "owner" },
+    { "id": 4, "name": "Dan", "role": "viewer" }
+  ]
+}
